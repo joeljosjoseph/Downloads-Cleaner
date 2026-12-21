@@ -1,8 +1,8 @@
 from pathlib import Path
 import shutil
 
-SOURCE = Path("test_downloads")
-DRY_RUN = False
+SOURCE = Path.home() / "Downloads"
+DRY_RUN = True
 
 CATEGORIES = {
     "Images": {".jpg", ".jpeg", ".png", ".gif", ".heic", ".webp"},
